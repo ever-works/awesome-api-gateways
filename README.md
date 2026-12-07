@@ -5,7 +5,7 @@ A curated directory of API gateways and API-management platforms, open source an
 ## 📑 Table of Contents
 
 - [Open Source Gateways (11)](#open-source-gateways)
-- [AI Gateways (5)](#ai-gateways)
+- [AI Gateways (6)](#ai-gateways)
 - [API Management Suites (10)](#api-management-suites)
 - [Developer Portals (7)](#developer-portals)
 - [Kubernetes Gateway API (1)](#kubernetes-gateway-api)
@@ -28,6 +28,7 @@ A curated directory of API gateways and API-management platforms, open source an
 
 ## AI Gateways
 
+- [11book](https://11book.ai/) - 11book is a pay-as-you-go API gateway with one key for Claude, GPT, Gemini and Grok models through OpenAI- and Anthropic-compatible endpoints, aimed at coding tools such as Claude Code, Codex CLI and Gemini CLI. Usage is billed per token in USD from a prepaid balance that does not expire, and each request's usage and charge is recorded. ([Read more](/details/11book.md)) `Paid` `API` `Llm` `Gateway`
 - [GoModel](https://github.com/go-model/go-model) - AI gateway written in Go with a unified OpenAI-compatible API for multiple LLM providers, USD cost tracking, budgets, usage analytics, guardrails, caching, and an admin dashboard. Released under MIT license with Docker support for self-hosted deployment. ([Read more](/details/gomodel.md)) `Open Source` `Self Hosted` `AI Powered` `API`
 - [one-api](https://github.com/songquanpeng/one-api) - one-api is an LLM API management and key redistribution system that unifies multiple model providers under a single OpenAI-compatible API. It supports providers including OpenAI, Azure, Anthropic Claude, Google Gemini, and others, enabling API key management and secondary distribution. It is a self-hosted, single-binary, Docker-ready open-source project (MIT licensed) with an English UI. ([Read more](/details/one-api.md)) `Open Source` `Self Hosted` `AI Powered` `Llm`
 - [OpenRouter](https://openrouter.ai) - OpenRouter is a router for LLMs and other AI models, providing unified access to multiple language models through a single API interface. It enables developers to route requests to different AI models, compare model performance, and manage AI model integrations from one endpoint. ([Read more](/details/openrouter.md)) `AI Powered` `Gateway` `Llm`
